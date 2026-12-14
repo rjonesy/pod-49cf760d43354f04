@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Ryan's X Audio</title>
+    <link>https://rjonesy.github.io/pod-49cf760d43354f04/</link>
+    <description>Audio ripped from videos Ryan liked or bookmarked on X. Personal feed.</description>
+    <language>en-us</language>
+    <atom:link href="https://rjonesy.github.io/pod-49cf760d43354f04/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Ryan Jones</itunes:author>
+    <itunes:summary>Audio ripped from videos Ryan liked or bookmarked on X. Personal feed.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:block>yes</itunes:block>
+    <itunes:image href="https://rjonesy.github.io/pod-49cf760d43354f04/cover.jpg" />
+    <image>
+      <url>https://rjonesy.github.io/pod-49cf760d43354f04/cover.jpg</url>
+      <title>Ryan's X Audio</title>
+      <link>https://rjonesy.github.io/pod-49cf760d43354f04/</link>
+    </image>
+    <itunes:category text="Technology" />
+    <itunes:owner>
+      <itunes:name>Ryan Jones</itunes:name>
+    </itunes:owner>
+    <lastBuildDate>Sun, 13 Dec 2026 17:15:04 +0000</lastBuildDate>
+    <item>
+      <title>Linear CEO Karri Saarinen: Why Pay for Software When You Can Build It Yourself?</title>
+      <description>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Asked why companies would pay for software when they can build everything themselves, Linear&amp;#x27;s Karri Saarinen says he doubts public companies should spend energy on in-house tooling (&amp;quot;if you&amp;#x27;re selling shoes, maybe don&amp;#x27;t build your own Slack&amp;quot;) and expects a pendulum swing back to buying. From Peter Yang&amp;#x27;s interview.&lt;/p&gt;&lt;p&gt;I asked @karrisaarinen (Linear CEO): &amp;quot;Why would companies pay for software when you can build everything yourself?&amp;quot;&lt;br/&gt;&lt;br/&gt;Here&amp;#x27;s his answer:&lt;br/&gt;&lt;br/&gt;&amp;quot;Whenever I see public companies talking about building their own tooling, I’m like, as a shareholder, do I really want you to do that?&lt;br/&gt;&lt;br/&gt;If you’re selling shoes, maybe you shouldn’t be building your own Slack. Does that increase the revenue of your shoe business?&lt;br/&gt;&lt;br/&gt;I think there’ll be a pendulum swing back where people realize they don’t want to be the builder and designer of all their tooling.&lt;br/&gt;&lt;br/&gt;Sometimes it’s okay to just buy something and forget about it. Just use it and put your mental energy into the things you actually care about.&amp;quot;&lt;br/&gt;&lt;br/&gt;📌 Watch our full interview here: https://t.co/uxfLgd0UDd&lt;/p&gt;&lt;p&gt;Peter Yang (@petergyang) — &lt;a href="https://x.com/petergyang/status/2132162400455708955"&gt;original post&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Asked why companies would pay for software when they can build everything themselves, Linear&amp;#x27;s Karri Saarinen says he doubts public companies should spend energy on in-house tooling (&amp;quot;if you&amp;#x27;re selling shoes, maybe don&amp;#x27;t build your own Slack&amp;quot;) and expects a pendulum swing back to buying. From Peter Yang&amp;#x27;s interview.&lt;/p&gt;&lt;p&gt;I asked @karrisaarinen (Linear CEO): &amp;quot;Why would companies pay for software when you can build everything yourself?&amp;quot;&lt;br/&gt;&lt;br/&gt;Here&amp;#x27;s his answer:&lt;br/&gt;&lt;br/&gt;&amp;quot;Whenever I see public companies talking about building their own tooling, I’m like, as a shareholder, do I really want you to do that?&lt;br/&gt;&lt;br/&gt;If you’re selling shoes, maybe you shouldn’t be building your own Slack. Does that increase the revenue of your shoe business?&lt;br/&gt;&lt;br/&gt;I think there’ll be a pendulum swing back where people realize they don’t want to be the builder and designer of all their tooling.&lt;br/&gt;&lt;br/&gt;Sometimes it’s okay to just buy something and forget about it. Just use it and put your mental energy into the things you actually care about.&amp;quot;&lt;br/&gt;&lt;br/&gt;📌 Watch our full interview here: https://t.co/uxfLgd0UDd&lt;/p&gt;&lt;p&gt;Peter Yang (@petergyang) — &lt;a href="https://x.com/petergyang/status/2132162400455708955"&gt;original post&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <itunes:summary>Asked why companies would pay for software when they can build everything themselves, Linear's Karri Saarinen says he doubts public companies should spend energy on in-house tooling ("if you're selling shoes, maybe don't build your own Slack") and expects a pendulum swing back to buying. From Peter Yang's interview.
+
+I asked @karrisaarinen (Linear CEO): "Why would companies pay for software when you can build everything yourself?"
+
+Here's his answer:
+
+"Whenever I see public companies talking about building their own tooling, I’m like, as a shareholder, do I really want you to do that?
+
+If you’re selling shoes, maybe you shouldn’t be building your own Slack. Does that increase the revenue of your shoe business?
+
+I think there’ll be a pendulum swing back where people realize they don’t want to be the builder and designer of all their tooling.
+
+Sometimes it’s okay to just buy something and forget about it. Just use it and put your mental energy into the things you actually care about."
+
+📌 Watch our full interview here: https://t.co/uxfLgd0UDd
+
+Peter Yang (@petergyang) https://x.com/petergyang/status/2132162400455708955</itunes:summary>
+      <link>https://x.com/petergyang/status/2132162400455708955</link>
+      <guid isPermaLink="false">x-post-2132162400455708955</guid>
+      <pubDate>Sun, 13 Dec 2026 17:15:04 +0000</pubDate>
+      <enclosure url="https://rjonesy.github.io/pod-49cf760d43354f04/episodes/2132162400455708955.mp3" length="643520" type="audio/mpeg" />
+      <itunes:duration>00:00:40</itunes:duration>
+      <itunes:author>Peter Yang (@petergyang)</itunes:author>
+      <itunes:image href="https://rjonesy.github.io/pod-49cf760d43354f04/art/2132162400455708955.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Linear's Karri Saarinen on Hiring for Product Taste and Judgment in the AI Era</title>
+      <description>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Answering what new grads should focus on, Saarinen says Linear almost never hired purely technical engineers: it hired for product sense and taste, and argues that even as AI solves more technical problems, people still need judgment about what good looks like in architecture, front end and design.&lt;/p&gt;&lt;p&gt;Linear CEO @karrisaarinen says the company has almost never hired purely technical engineers, placing a premium on product taste and judgment instead:&lt;br/&gt;&lt;br/&gt;&amp;quot;We always wanted to hire people with product sense or some kind of product taste, and we would interview for that.&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;A lot of technical problems AI can solve a lot better now. But then I think you still need experience or some understanding of what good looks like.&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;There&amp;#x27;s still always judgment calls I think ideally those technical folks  have to make.&amp;quot;&lt;br/&gt;&lt;br/&gt;@linear&lt;/p&gt;&lt;p&gt;MTS (@MTSlive) — &lt;a href="https://x.com/MTSlive/status/2130449882213392891"&gt;original post&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Answering what new grads should focus on, Saarinen says Linear almost never hired purely technical engineers: it hired for product sense and taste, and argues that even as AI solves more technical problems, people still need judgment about what good looks like in architecture, front end and design.&lt;/p&gt;&lt;p&gt;Linear CEO @karrisaarinen says the company has almost never hired purely technical engineers, placing a premium on product taste and judgment instead:&lt;br/&gt;&lt;br/&gt;&amp;quot;We always wanted to hire people with product sense or some kind of product taste, and we would interview for that.&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;A lot of technical problems AI can solve a lot better now. But then I think you still need experience or some understanding of what good looks like.&amp;quot;&lt;br/&gt;&lt;br/&gt;&amp;quot;There&amp;#x27;s still always judgment calls I think ideally those technical folks  have to make.&amp;quot;&lt;br/&gt;&lt;br/&gt;@linear&lt;/p&gt;&lt;p&gt;MTS (@MTSlive) — &lt;a href="https://x.com/MTSlive/status/2130449882213392891"&gt;original post&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <itunes:summary>Answering what new grads should focus on, Saarinen says Linear almost never hired purely technical engineers: it hired for product sense and taste, and argues that even as AI solves more technical problems, people still need judgment about what good looks like in architecture, front end and design.
+
+Linear CEO @karrisaarinen says the company has almost never hired purely technical engineers, placing a premium on product taste and judgment instead:
+
+"We always wanted to hire people with product sense or some kind of product taste, and we would interview for that."
+
+"A lot of technical problems AI can solve a lot better now. But then I think you still need experience or some understanding of what good looks like."
+
+"There's still always judgment calls I think ideally those technical folks  have to make."
+
+@linear
+
+MTS (@MTSlive) https://x.com/MTSlive/status/2130449882213392891</itunes:summary>
+      <link>https://x.com/MTSlive/status/2130449882213392891</link>
+      <guid isPermaLink="false">x-post-2130449882213392891</guid>
+      <pubDate>Tue, 08 Dec 2026 23:50:08 +0000</pubDate>
+      <enclosure url="https://rjonesy.github.io/pod-49cf760d43354f04/episodes/2130449882213392891.mp3" length="1617775" type="audio/mpeg" />
+      <itunes:duration>00:01:41</itunes:duration>
+      <itunes:author>MTS (@MTSlive)</itunes:author>
+      <itunes:image href="https://rjonesy.github.io/pod-49cf760d43354f04/art/2130449882213392891.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>NFL Interview: 'The Curtain Pulled Back' on a Locker-Room Falling Out</title>
+      <description>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; A candid interview excerpt in which an NFL insider walks through the weeks leading up to a sudden split: a teammate who dozed off in quarterback meetings and missed walkthroughs, attempts to coach him through it, and how the news broke the night before. Speaker and names are not clearly identifiable from the transcript; see the original post.&lt;/p&gt;&lt;p&gt;you NEVER see the curtain pulled back like this&lt;br/&gt;&lt;br/&gt;the most incredible NFL interview I’ve ever seen&lt;br/&gt;&lt;br/&gt;take a few minutes and watch this (this is only a part of it) https://t.co/jxhxkoj97f&lt;/p&gt;&lt;p&gt;Warren Sharp (@SharpFootball) — &lt;a href="https://x.com/SharpFootball/status/2125668898804814156"&gt;original post&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; A candid interview excerpt in which an NFL insider walks through the weeks leading up to a sudden split: a teammate who dozed off in quarterback meetings and missed walkthroughs, attempts to coach him through it, and how the news broke the night before. Speaker and names are not clearly identifiable from the transcript; see the original post.&lt;/p&gt;&lt;p&gt;you NEVER see the curtain pulled back like this&lt;br/&gt;&lt;br/&gt;the most incredible NFL interview I’ve ever seen&lt;br/&gt;&lt;br/&gt;take a few minutes and watch this (this is only a part of it) https://t.co/jxhxkoj97f&lt;/p&gt;&lt;p&gt;Warren Sharp (@SharpFootball) — &lt;a href="https://x.com/SharpFootball/status/2125668898804814156"&gt;original post&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <itunes:summary>A candid interview excerpt in which an NFL insider walks through the weeks leading up to a sudden split: a teammate who dozed off in quarterback meetings and missed walkthroughs, attempts to coach him through it, and how the news broke the night before. Speaker and names are not clearly identifiable from the transcript; see the original post.
+
+you NEVER see the curtain pulled back like this
+
+the most incredible NFL interview I’ve ever seen
+
+take a few minutes and watch this (this is only a part of it) https://t.co/jxhxkoj97f
+
+Warren Sharp (@SharpFootball) https://x.com/SharpFootball/status/2125668898804814156</itunes:summary>
+      <link>https://x.com/SharpFootball/status/2125668898804814156</link>
+      <guid isPermaLink="false">x-post-2125668898804814156</guid>
+      <pubDate>Wed, 25 Nov 2026 19:12:13 +0000</pubDate>
+      <enclosure url="https://rjonesy.github.io/pod-49cf760d43354f04/episodes/2125668898804814156.mp3" length="6403827" type="audio/mpeg" />
+      <itunes:duration>00:06:40</itunes:duration>
+      <itunes:author>Warren Sharp (@SharpFootball)</itunes:author>
+      <itunes:image href="https://rjonesy.github.io/pod-49cf760d43354f04/art/2125668898804814156.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Anthropic's CEO: Chat Is Temporary, So What Should the Next AI Interface Look Like?</title>
+      <description>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Two people discuss why today&amp;#x27;s AI UIs (text boxes, voice modes) are essentially unchanged from 1970s terminals. As agents do work end-to-end, the human&amp;#x27;s job becomes checking it, which needs an interface that is slick most of the time but lets you dive into details when something&amp;#x27;s wrong.&lt;/p&gt;&lt;p&gt;the ceo of anthropic thinks chat is temporary and talks about what the next interface should look like: https://t.co/sX3EcbTt9N&lt;/p&gt;&lt;p&gt;Kshitij (@okkshitij) — &lt;a href="https://x.com/okkshitij/status/2125623846934127008"&gt;original post&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Two people discuss why today&amp;#x27;s AI UIs (text boxes, voice modes) are essentially unchanged from 1970s terminals. As agents do work end-to-end, the human&amp;#x27;s job becomes checking it, which needs an interface that is slick most of the time but lets you dive into details when something&amp;#x27;s wrong.&lt;/p&gt;&lt;p&gt;the ceo of anthropic thinks chat is temporary and talks about what the next interface should look like: https://t.co/sX3EcbTt9N&lt;/p&gt;&lt;p&gt;Kshitij (@okkshitij) — &lt;a href="https://x.com/okkshitij/status/2125623846934127008"&gt;original post&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <itunes:summary>Two people discuss why today's AI UIs (text boxes, voice modes) are essentially unchanged from 1970s terminals. As agents do work end-to-end, the human's job becomes checking it, which needs an interface that is slick most of the time but lets you dive into details when something's wrong.
+
+the ceo of anthropic thinks chat is temporary and talks about what the next interface should look like: https://t.co/sX3EcbTt9N
+
+Kshitij (@okkshitij) https://x.com/okkshitij/status/2125623846934127008</itunes:summary>
+      <link>https://x.com/okkshitij/status/2125623846934127008</link>
+      <guid isPermaLink="false">x-post-2125623846934127008</guid>
+      <pubDate>Wed, 25 Nov 2026 16:13:11 +0000</pubDate>
+      <enclosure url="https://rjonesy.github.io/pod-49cf760d43354f04/episodes/2125623846934127008.mp3" length="2124770" type="audio/mpeg" />
+      <itunes:duration>00:02:13</itunes:duration>
+      <itunes:author>Kshitij (@okkshitij)</itunes:author>
+      <itunes:image href="https://rjonesy.github.io/pod-49cf760d43354f04/art/2125623846934127008.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>Mercury CEO Immad Akhund: Product Taste Isn't Mine, My Job Is to Be the Annoyed User</title>
+      <description>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Immad Akhund says most of Mercury&amp;#x27;s product taste comes from its designers and PMs, not him; his role is to use Mercury (his own fund runs on it), go deep on what ships, and complain, putting himself in a new user&amp;#x27;s shoes and listing everything that would bug him.&lt;/p&gt;&lt;p&gt;At Mercury, the product taste mostly isn&amp;#x27;t Immad Akhund&amp;#x27;s. His job is to be the annoyed user: he runs his own fund and his wife&amp;#x27;s business on Mercury, goes deep on what ships, and complains.&lt;br/&gt;&lt;br/&gt;@immad:&lt;br/&gt;&lt;br/&gt;&amp;quot;Firstly, it&amp;#x27;s not my product taste most of the time... Most of the time the designer working on the product has thought about it way more than I have.&lt;br/&gt;&lt;br/&gt;So the main thing I do is when that slips up, I&amp;#x27;m going to complain a lot, not like in a, &amp;quot;Oh, this team sucks.&amp;quot; But I&amp;#x27;ll go, and not always, but I try to go pretty deep into products we ship... I have my own fund on Mercury, my wife&amp;#x27;s business on Mercury. So I just test these things out and I&amp;#x27;m like, &amp;quot;Okay, is this good or not?&amp;quot; And then I give that feedback to the team.&lt;br/&gt;&lt;br/&gt;So in that sense, I think actually complaining is a pretty good skillset...&lt;br/&gt;&lt;br/&gt;...The product thinking and delivering a great product, you can&amp;#x27;t be doing that top-down. The team has to be driving that.&amp;quot;&lt;/p&gt;&lt;p&gt;Knuckle Up with Nakul (@KnuckleUpHQ) — &lt;a href="https://x.com/KnuckleUpHQ/status/2125351379669495939"&gt;original post&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;&lt;b&gt;Summary:&lt;/b&gt; Immad Akhund says most of Mercury&amp;#x27;s product taste comes from its designers and PMs, not him; his role is to use Mercury (his own fund runs on it), go deep on what ships, and complain, putting himself in a new user&amp;#x27;s shoes and listing everything that would bug him.&lt;/p&gt;&lt;p&gt;At Mercury, the product taste mostly isn&amp;#x27;t Immad Akhund&amp;#x27;s. His job is to be the annoyed user: he runs his own fund and his wife&amp;#x27;s business on Mercury, goes deep on what ships, and complains.&lt;br/&gt;&lt;br/&gt;@immad:&lt;br/&gt;&lt;br/&gt;&amp;quot;Firstly, it&amp;#x27;s not my product taste most of the time... Most of the time the designer working on the product has thought about it way more than I have.&lt;br/&gt;&lt;br/&gt;So the main thing I do is when that slips up, I&amp;#x27;m going to complain a lot, not like in a, &amp;quot;Oh, this team sucks.&amp;quot; But I&amp;#x27;ll go, and not always, but I try to go pretty deep into products we ship... I have my own fund on Mercury, my wife&amp;#x27;s business on Mercury. So I just test these things out and I&amp;#x27;m like, &amp;quot;Okay, is this good or not?&amp;quot; And then I give that feedback to the team.&lt;br/&gt;&lt;br/&gt;So in that sense, I think actually complaining is a pretty good skillset...&lt;br/&gt;&lt;br/&gt;...The product thinking and delivering a great product, you can&amp;#x27;t be doing that top-down. The team has to be driving that.&amp;quot;&lt;/p&gt;&lt;p&gt;Knuckle Up with Nakul (@KnuckleUpHQ) — &lt;a href="https://x.com/KnuckleUpHQ/status/2125351379669495939"&gt;original post&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <itunes:summary>Immad Akhund says most of Mercury's product taste comes from its designers and PMs, not him; his role is to use Mercury (his own fund runs on it), go deep on what ships, and complain, putting himself in a new user's shoes and listing everything that would bug him.
+
+At Mercury, the product taste mostly isn't Immad Akhund's. His job is to be the annoyed user: he runs his own fund and his wife's business on Mercury, goes deep on what ships, and complains.
+
+@immad:
+
+"Firstly, it's not my product taste most of the time... Most of the time the designer working on the product has thought about it way more than I have.
+
+So the main thing I do is when that slips up, I'm going to complain a lot, not like in a, "Oh, this team sucks." But I'll go, and not always, but I try to go pretty deep into products we ship... I have my own fund on Mercury, my wife's business on Mercury. So I just test these things out and I'm like, "Okay, is this good or not?" And then I give that feedback to the team.
+
+So in that sense, I think actually complaining is a pretty good skillset...
+
+...The product thinking and delivering a great product, you can't be doing that top-down. The team has to be driving that."
+
+Knuckle Up with Nakul (@KnuckleUpHQ) https://x.com/KnuckleUpHQ/status/2125351379669495939</itunes:summary>
+      <link>https://x.com/KnuckleUpHQ/status/2125351379669495939</link>
+      <guid isPermaLink="false">x-post-2125351379669495939</guid>
+      <pubDate>Tue, 24 Nov 2026 22:10:30 +0000</pubDate>
+      <enclosure url="https://rjonesy.github.io/pod-49cf760d43354f04/episodes/2125351379669495939.mp3" length="1650401" type="audio/mpeg" />
+      <itunes:duration>00:01:43</itunes:duration>
+      <itunes:author>Knuckle Up with Nakul (@KnuckleUpHQ)</itunes:author>
+      <itunes:image href="https://rjonesy.github.io/pod-49cf760d43354f04/art/2125351379669495939.jpg" />
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+  </channel>
+</rss>
